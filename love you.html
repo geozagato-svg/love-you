@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Você ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 3em;
+        }
+
+        p {
+            font-size: 1.5em;
+        }
+
+        .heart {
+            font-size: 80px;
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        button {
+            background: white;
+            color: #ff4b6e;
+            border: none;
+            padding: 15px 25px;
+            font-size: 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #ffe0e6;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 10px;
+            width: 100%;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>❤️ Eu te amo ❤️</h1>
+        <p>Você é a melhor coisa que já aconteceu na minha vida.</p>
+        <p>Cada momento com você é especial 💖</p>
+
+        <div class="heart">❤️</div>
+
+        <button onclick="mensagem()">Clique aqui</button>
+    </div>
+
+    <footer>
+        feito por geovanna zagato 💕
+    </footer>
+
+    <script>
+        function mensagem() {
+            alert("Eu te amo mais do que palavras podem dizer 💕");
+        }
+    </script>
+
+</body>
+</html>
